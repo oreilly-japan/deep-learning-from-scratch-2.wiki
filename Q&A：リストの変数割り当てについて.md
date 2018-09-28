@@ -10,6 +10,7 @@ class MatMul:
 
     def forward(self, x):
         W, = self.params
+        out = np.dot(x, W)
         ....　　　　　　
 ```
 
