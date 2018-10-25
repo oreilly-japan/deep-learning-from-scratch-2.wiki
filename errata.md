@@ -6,6 +6,7 @@
 
 ### 第1刷
 
-|頁            |誤  |正  |
-|:--           |:-- |:-- |
-|2章 P.80 L.7  |中身の実装は、式(2.6)をそのまま実装したものです。ひとつ補足すると、ここでは`np.log2(0)=-inf`を避けるために`eps`という微小な値を使用しています。 |<img src=https://user-images.githubusercontent.com/8306554/43496470-8ac7fa60-9578-11e8-84f2-6847f5480598.png width=3000> |
+|頁               |誤  |正  |
+|:--              |:-- |:-- |
+|2章 P.80 L.7     |中身の実装は、式(2.6)をそのまま実装したものです。ひとつ補足すると、ここでは`np.log2(0)=-inf`を避けるために`eps`という微小な値を使用しています。 |<img src=https://user-images.githubusercontent.com/8306554/43496470-8ac7fa60-9578-11e8-84f2-6847f5480598.png width=3000> |
+|4章 P.172 図4-23 |<img src=https://user-images.githubusercontent.com/8306554/47470615-7ad42f00-d841-11e8-8912-bf9c08e8be82.png width=3000> |<img src=https://user-images.githubusercontent.com/8306554/47470645-a820dd00-d841-11e8-8d55-1c358d70582d.png width=3000> |
