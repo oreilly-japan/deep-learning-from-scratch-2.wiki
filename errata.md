@@ -4,6 +4,12 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+### 第2刷まで
+
+|頁               |誤  |正  |
+|:--              |:-- |:-- |
+|2章 P.71 L.3     |共起行列（co-occurence matrix） |共起行列（co-occurrence matrix） |
+
 ### 第1刷
 
 |頁               |誤  |正  |
