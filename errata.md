@@ -4,6 +4,13 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+### 第3刷まで
+
+|頁               |誤  |正  |
+|:--              |:-- |:-- |
+|6章 P.272 L.4    |パープレキシティ（`best_ppl`）を下回った場合、学習係数を1/4にします。 |パープレキシティ（`best_ppl`）を上回った場合、学習係数を1/4にします。 |
+|7章 P.307 L.20   |`id_to_char, verbose)` |`id_to_char, verbose, is_reverse)` |
+
 ### 第2刷まで
 
 |頁               |誤  |正  |
@@ -25,3 +32,4 @@
 |7章 P.317 L.11   |`# model = Seq2seq(vocab_size, wordvec_size, hideen_size)` |`# model = Seq2seq(vocab_size, wordvec_size, hidden_size)` |
 |7章 P.317 L.12   |`model = PeekySeq2seq(vocab_size, wordvec_size, hideen_size)` |`model = PeekySeq2seq(vocab_size, wordvec_size, hidden_size)` |
 |8章 P.349 図8-21 右上  |[am, a, cat, <eos>] |[I, am, a, cat, <eos>] |
+
